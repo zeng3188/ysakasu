@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#210711">
+    <meta
+      name="description"
+      content="WWR IOS 应用与 iOS 安装格式的简要介绍。"
+    >
+    <title>WWR IOS</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <a class="wordmark" href="#home" aria-label="WWR IOS 首页">WWR<span>.</span></a>
+        <nav class="site-nav" aria-label="页面导航">
+          <a href="#certificate">证书说明</a>
+          <a href="#recording">实机录屏</a>
+          <a href="#redeem">兑换码</a>
+        </nav>
+      </header>
+
+      <section class="intro" id="home" aria-labelledby="page-title">
+        <p class="eyebrow"><span aria-hidden="true"></span> WWR IOS · 安装与游玩指南</p>
+        <h1 id="page-title">WWR <span>IOS</span></h1>
+        <p class="hero-note">从准备证书，到查看实机演示，再到进入游戏。三步开始你的 WWR 体验。</p>
+        <a class="primary-link" href="#certificate">查看开始步骤 <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <div class="steps">
+        <section class="step-card certificate-card" id="certificate" aria-labelledby="certificate-title">
+          <div class="step-heading">
+            <p class="step-number">STEP 01 <span>准备安装</span></p>
+          </div>
+          <h2 id="certificate-title">了解 iOS 应用与开发者证书</h2>
+          <p class="summary">
+            IPA 是 Apple iOS 应用的安装包格式，包含应用运行所需的程序与资源。开发者证书用于对应用签名、标识开发者，并支持符合 Apple 规则的安装与测试。
+          </p>
+   <p class="install-note">证书可以自行闲鱼购买，一般会有教程安装全能签，或者在ios上打开<a href="https://sign.drnrt8.cn" target="_blank" rel="noopener noreferrer">全能签官网</a>进行安装。</p>
+        </section>
+
+        <section class="step-card recording-card" id="recording" aria-labelledby="recording-title">
+          <div class="gameplay-heading">
+            <p class="step-number" id="recording-title">STEP 02 <span>安装教程</span></p>
+            <span class="load-note">播放时加载</span>
+          </div>
+          <video class="gameplay-video" controls preload="none" playsinline aria-label="WWR IOS 实机录屏">
+            <source src="media/gameplay.mp4" type="video/mp4">
+            您的浏览器暂不支持播放此视频。
+          </video>
+          <p class="video-caption">点击播放后加载录屏，页面初始载入时不会下载视频。</p>
+          <a
+            class="download-button"
+            href="download/WR.ipa"
+            download="WR.ipa"
+          >
+            <span aria-hidden="true">↓</span> 下载
+          </a>
+        </section>
+
+        <section class="step-card redeem-card" id="redeem" aria-labelledby="redeem-title">
+          <div class="step-heading">
+            <p class="step-number">STEP 03 <span>进入游戏</span></p>
+          </div>
+          <h2 id="redeem-title">打开程序，输入兑换码</h2>
+          <p class="install-note">验证后即可生效。</p>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <a class="wordmark" href="#home">WWR<span>.</span></a>
+        <a class="back-to-top" href="#home">回到顶部 ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>
