@@ -44,46 +44,31 @@
           <p class="summary">
             IPA 是 Apple iOS 应用的安装包格式，包含应用运行所需的程序与资源。开发者证书用于对应用签名、标识开发者，并支持符合 Apple 规则的安装与测试。
           </p>
-   <h3 class="install-method-title">手机安装（推荐）</h3>
-<p class="install-note">证书可以自行闲鱼购买，一般会有教程安装全能签，或者在 iOS 上打开<a href="https://sign.drnrt8.cn" target="_blank" rel="noopener noreferrer">全能签官网</a>进行安装，完成后在手机“设置 → 隐私”中滑到最底部，打开开发者选项。</p>
-
-<h3 class="install-method-title">PC 安装（麻烦）</h3>
-<p class="tutorial-intro pc-install-intro">电脑安装步骤较多，可左右滑动查看。以下说明仅适用于你有权使用、且来源可信的应用安装包。</p>
-<div class="tutorial-track pc-install-track" role="region" aria-label="PC 安装说明，可横向滑动" tabindex="0">
-  <article class="tutorial-slide pc-install-slide" id="pc-install-source" aria-labelledby="pc-install-source-title">
+   <p class="tutorial-intro install-method-intro">左右滑动切换手机和 PC 安装方式。</p>
+<div class="tutorial-track install-method-track" role="region" aria-label="手机与 PC 安装说明，可横向滑动" tabindex="0">
+  <article class="tutorial-slide install-method-slide" id="install-phone" aria-labelledby="install-phone-title">
     <div class="tutorial-copy">
-      <p class="tutorial-index">01 / 04 · 安装包</p>
-      <h3 id="pc-install-source-title">先确认应用来源</h3>
-      <p>仅使用开发者授权、来源可验证的 IPA 文件。请勿安装破解包或未经授权修改的应用，以免带来账号、设备或隐私风险。</p>
+      <p class="tutorial-index" id="install-phone-title">01 / 02 · 手机安装（推荐）</p>
+      <p class="install-note">证书可以自行闲鱼购买，一般会有教程安装全能签，或者在 iOS 上打开<a href="https://sign.drnrt8.cn" target="_blank" rel="noopener noreferrer">全能签官网</a>进行安装，完成后在手机“设置 → 隐私”中滑到最底部，打开开发者选项。</p>
     </div>
   </article>
-  <article class="tutorial-slide pc-install-slide" id="pc-install-tool" aria-labelledby="pc-install-tool-title">
+  <article class="tutorial-slide install-method-slide" id="install-pc" aria-labelledby="install-pc-title">
     <div class="tutorial-copy">
-      <p class="tutorial-index">02 / 04 · 电脑工具</p>
-      <h3 id="pc-install-tool-title">了解 Sideloadly</h3>
-      <p>安装前请核实工具的发布来源与安全性。<a href="https://iosgods.com/topic/130167-windowsmacos-introducing-sideloadly-working-cydia-impactor-altstore-alternative/#comment-4107220" target="_blank" rel="noopener noreferrer">Sideloadly</a> 链接指向第三方讨论页面，并非 Apple 官方支持页面。</p>
-    </div>
-  </article>
-  <article class="tutorial-slide pc-install-slide" id="pc-install-device" aria-labelledby="pc-install-device-title">
-    <div class="tutorial-copy">
-      <p class="tutorial-index">03 / 04 · 连接设备</p>
-      <h3 id="pc-install-device-title">检查设备连接</h3>
-      <p>使用可靠的数据线连接 iPhone 或 iPad，并解锁设备。只在确认电脑可信时，才允许设备与其连接。</p>
-    </div>
-  </article>
-  <article class="tutorial-slide pc-install-slide" id="pc-install-safety" aria-labelledby="pc-install-safety-title">
-    <div class="tutorial-copy">
-      <p class="tutorial-index">04 / 04 · 安全检查</p>
-      <h3 id="pc-install-safety-title">保护账号与设备</h3>
-      <p>按照 Apple 官方说明完成开发者模式或信任设置。不要向不可信的第三方工具提供 Apple 账户密码，也不要信任来源不明的开发者或描述文件。</p>
+      <p class="tutorial-index">02 / 02 · PC 安装（麻烦）</p>
+      <h3 id="install-pc-title">电脑安装提示</h3>
+      <p class="pc-install-intro">电脑安装步骤较多。以下说明仅适用于你有权使用、且来源可信的应用安装包。</p>
+      <ol class="pc-install-steps">
+        <li><span>01</span><p>仅使用开发者授权、来源可验证的 IPA 文件；请勿安装破解包或未经授权修改的应用。</p></li>
+        <li><span>02</span><p>安装前请核实工具的发布来源与安全性。<a href="https://iosgods.com/topic/130167-windowsmacos-introducing-sideloadly-working-cydia-impactor-altstore-alternative/#comment-4107220" target="_blank" rel="noopener noreferrer">Sideloadly</a> 链接指向第三方讨论页面，并非 Apple 官方支持页面。</p></li>
+        <li><span>03</span><p>使用可靠的数据线连接 iPhone 或 iPad 并解锁设备；只在确认电脑可信时允许设备与其连接。</p></li>
+        <li><span>04</span><p>开发者模式或信任设置请按照 Apple 官方说明操作。不要向不可信的第三方工具提供 Apple 账户密码，也不要信任来源不明的开发者或描述文件。</p></li>
+      </ol>
     </div>
   </article>
 </div>
-<nav class="tutorial-pagination" aria-label="选择 PC 安装说明">
-  <a href="#pc-install-source">01 来源</a>
-  <a href="#pc-install-tool">02 工具</a>
-  <a href="#pc-install-device">03 连接</a>
-  <a href="#pc-install-safety">04 安全</a>
+<nav class="tutorial-pagination" aria-label="选择安装方式">
+  <a href="#install-phone">01 手机</a>
+  <a href="#install-pc">02 PC</a>
 </nav>
         </section>
 
