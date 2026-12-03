@@ -89,7 +89,7 @@
                 <figure class="axis-figure">
                   <svg viewBox="0 0 300 210" role="img" aria-labelledby="axis-title axis-desc">
                     <title id="axis-title">X、Y、Z 三维坐标轴示意图</title>
-                    <desc id="axis-desc">三条带箭头且互相垂直的坐标轴从原点 O 发出，分别标记 X、Y 和 Z。</desc>
+                    <desc id="axis-desc">三条互相垂直的坐标轴从原点 O 发出。X 轴上标出相反的 A、B 两个移动方向。</desc>
                     <defs>
                       <marker id="axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
                         <path d="M0,0 L8,4 L0,8 Z" fill="#ef9bb4"></path>
@@ -98,13 +98,18 @@
                     <path class="axis-line axis-x" d="M128 112 L266 112"></path>
                     <path class="axis-line axis-y" d="M128 112 L48 164"></path>
                     <path class="axis-line axis-z" d="M128 112 L128 24"></path>
+                    <path class="axis-line axis-direction" d="M196 112 L160 112"></path>
+                    <path class="axis-line axis-direction" d="M196 112 L232 112"></path>
                     <circle class="axis-origin" cx="128" cy="112" r="5"></circle>
+                    <circle class="axis-midpoint" cx="196" cy="112" r="4"></circle>
                     <text class="axis-label" x="276" y="118">X</text>
                     <text class="axis-label" x="30" y="180">Y</text>
                     <text class="axis-label" x="125" y="18">Z</text>
+                    <text class="axis-direction-label" x="165" y="98">A</text>
+                    <text class="axis-direction-label" x="215" y="98">B</text>
                     <text class="axis-origin-label" x="139" y="132">原点 O</text>
                   </svg>
-                  <figcaption>三条坐标轴互相垂直，共同描述空间中的位置。</figcaption>
+                  <figcaption>X 轴中点左侧滑动沿 A 方向前进；中点右侧滑动则沿 B 方向前进。</figcaption>
                 </figure>
               </div>
               <figure class="tutorial-image">
@@ -152,6 +157,7 @@
 
       <footer class="footer">
         <a class="wordmark" href="#home">WWR<span>.</span></a>
+        <a class="contact-link" href="https://t.me/Gracia081zjadbbwh" target="_blank" rel="noopener noreferrer">联系我 · Telegram</a>
         <a class="back-to-top" href="#home">回到顶部 ↑</a>
       </footer>
     </main>

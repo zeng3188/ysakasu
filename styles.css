@@ -456,6 +456,25 @@ h1 span {
   stroke: #c94c78;
 }
 
+.axis-direction {
+  stroke: #fff1f5;
+  stroke-width: 2;
+}
+
+.axis-midpoint {
+  fill: #fff1f5;
+  stroke: #c03260;
+  stroke-width: 2;
+}
+
+.axis-direction-label {
+  fill: #fff1f5;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
 .axis-z {
   stroke: #ffd0dd;
 }
@@ -544,6 +563,17 @@ h1 span {
 .footer {
   min-height: 68px;
   border-top: 1px solid rgb(255 238 243 / 13%);
+}
+
+.contact-link {
+  color: #edb4c5;
+  font-size: 11px;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.contact-link:hover {
+  color: var(--paper);
 }
 
 @media (max-width: 600px) {
