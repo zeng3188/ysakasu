@@ -688,3 +688,29 @@ h1 span {
     transition-duration: 0.01ms !important;
   }
 }
+.install-method-title {
+  margin: 25px 0 0;
+  color: var(--paper);
+  font-size: 15px;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+}
+
+.pc-install-intro {
+  margin: 10px 0 10px;
+}
+
+.pc-install-slide {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pc-install-slide a {
+  color: #ffd1de;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.pc-install-slide a:hover {
+  color: var(--paper);
+}
