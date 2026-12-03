@@ -71,7 +71,7 @@
           </div>
           <h2 id="tutorial-title">认识模组菜单</h2>
           <p class="tutorial-intro">
-            三张图依次介绍对战、人机与画质页面。手机上横向滑动即可切换，也可以用下方按钮跳转。
+            三张图依次介绍对战、人机(PVE)与画质页面。手机上横向滑动即可切换，也可以用下方按钮跳转。
           </p>
 
           <div class="tutorial-track" role="region" aria-label="模组菜单教程，可横向滑动" tabindex="0">
@@ -80,11 +80,11 @@
                 <p class="tutorial-index">01 / 03 · 对战</p>
                 <h3 id="tutorial-battle-title">状态、信标与三维坐标</h3>
                 <p>
-                  对战页集中展示机器人状态、信标和位置相关控件。X、Y、Z 是三条互相垂直的空间轴，可用来理解游戏中的三维坐标。
-                  坐标示意图只说明方向关系，不代表游戏内的实际数值或轴向定义。
+                  点击挂载机器人绑定好后开始使用，机器人死亡后需要点击清楚缓存重新挂载新的机器人，点击传送信标会立即传送到信标位置，再点开自动传送会自动在信标间传送。X、Y、Z 是三条互相垂直的空间轴，用来理解游戏中的三维坐标。
+                  
                 </p>
                 <p class="tutorial-caution">
-                  涉及位置或对局状态的功能可能影响游戏规则；请仅在自己拥有或获授权的测试环境中使用。
+                  开启滞空锁定，调整坐标后机器人不会下落
                 </p>
                 <figure class="axis-figure">
                   <svg viewBox="0 0 300 210" role="img" aria-labelledby="axis-title axis-desc">
@@ -109,7 +109,7 @@
                     <text class="axis-direction-label" x="215" y="98">B</text>
                     <text class="axis-origin-label" x="139" y="132">原点 O</text>
                   </svg>
-                  <figcaption>X 轴中点左侧滑动沿 A 方向前进；中点右侧滑动则沿 B 方向前进。</figcaption>
+                  <figcaption>在模组菜单中XZ轴中间左侧区域任意侧滑动会沿 A 方向前进；反之。</figcaption>
                 </figure>
               </div>
               <figure class="tutorial-image">
@@ -120,10 +120,10 @@
 
             <article class="tutorial-slide" id="tutorial-pve" aria-labelledby="tutorial-pve-title">
               <div class="tutorial-copy">
-                <p class="tutorial-index">02 / 03 · 人机</p>
-                <h3 id="tutorial-pve-title">PVE 与机器人选项</h3>
+                <p class="tutorial-index">02 / 03 · 人机(PVE)</p>
+                <h3 id="tutorial-pve-title">PVE </h3>
                 <p>
-                  人机页面汇集机器人相关选项。请先确认当前模式和选项说明，再按游戏规则使用；可能改变对局状态的功能，仅限本地或明确授权的测试场景。
+                  一键清除小机器人。
                 </p>
               </div>
               <figure class="tutorial-image">
@@ -149,7 +149,7 @@
 
           <nav class="tutorial-pagination" aria-label="选择教程页面">
             <a href="#tutorial-battle">01 对战</a>
-            <a href="#tutorial-pve">02 人机</a>
+            <a href="#tutorial-pve">02 人机(PVE)</a>
             <a href="#tutorial-quality">03 画质</a>
           </nav>
         </section>
