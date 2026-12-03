@@ -221,6 +221,12 @@ h1 span {
     linear-gradient(145deg, rgb(53 8 28 / 94%), rgb(20 4 12 / 97%));
 }
 
+.tutorial-card {
+  background:
+    radial-gradient(ellipse at 100% 0%, rgb(181 42 87 / 20%), transparent 48%),
+    linear-gradient(145deg, rgb(61 10 34 / 95%), rgb(22 5 15 / 98%));
+}
+
 .step-heading {
   display: flex;
   align-items: center;
@@ -334,6 +340,207 @@ h1 span {
   font-size: 17px;
 }
 
+.tutorial-intro {
+  max-width: 700px;
+  margin: -4px 0 22px;
+  color: rgb(255 248 248 / 72%);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.tutorial-track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: rgb(238 158 181 / 55%) rgb(255 255 255 / 7%);
+  scrollbar-width: thin;
+}
+
+.tutorial-track:focus-visible {
+  outline: 2px solid #ffc1d1;
+  outline-offset: 5px;
+}
+
+.tutorial-track::-webkit-scrollbar {
+  height: 7px;
+}
+
+.tutorial-track::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgb(255 255 255 / 7%);
+}
+
+.tutorial-track::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgb(238 158 181 / 55%);
+}
+
+.tutorial-slide {
+  display: grid;
+  min-width: 0;
+  flex: 0 0 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.62fr);
+  align-items: start;
+  gap: clamp(20px, 4vw, 42px);
+  padding: 4px 4px 18px;
+  scroll-margin-inline: 0;
+  scroll-snap-align: start;
+}
+
+.tutorial-copy {
+  min-width: 0;
+}
+
+.tutorial-index {
+  margin: 0 0 10px;
+  color: var(--berry-light);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+}
+
+.tutorial-copy h3 {
+  margin: 0 0 13px;
+  color: var(--paper);
+  font-size: clamp(18px, 2.5vw, 22px);
+  font-weight: 620;
+  letter-spacing: -0.03em;
+}
+
+.tutorial-copy > p:not(.tutorial-index, .tutorial-caution) {
+  margin: 0;
+  color: rgb(255 248 248 / 78%);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.tutorial-caution {
+  margin: 15px 0 0;
+  padding: 10px 12px;
+  border-left: 2px solid var(--berry-bright);
+  border-radius: 0 9px 9px 0;
+  background: rgb(192 50 96 / 9%);
+  color: #f0c4d1;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.axis-figure {
+  max-width: 320px;
+  margin: 19px 0 0;
+  padding: 9px 12px 10px;
+  border: 1px solid rgb(255 231 239 / 11%);
+  border-radius: 14px;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgb(192 50 96 / 13%), transparent 72%),
+    rgb(12 3 8 / 55%);
+}
+
+.axis-figure svg {
+  display: block;
+  width: 100%;
+  max-height: 155px;
+}
+
+.axis-line {
+  fill: none;
+  stroke: #ef9bb4;
+  stroke-linecap: round;
+  stroke-width: 3;
+  marker-end: url("#axis-arrow");
+}
+
+.axis-y {
+  stroke: #c94c78;
+}
+
+.axis-z {
+  stroke: #ffd0dd;
+}
+
+.axis-origin {
+  fill: var(--paper);
+  stroke: var(--berry-bright);
+  stroke-width: 3;
+}
+
+.axis-label,
+.axis-origin-label {
+  fill: #fff1f5;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.axis-origin-label {
+  fill: #d7aeba;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.axis-figure figcaption,
+.tutorial-image figcaption {
+  color: rgb(255 248 248 / 57%);
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.tutorial-image {
+  width: 100%;
+  max-width: 285px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 1px solid rgb(255 231 239 / 15%);
+  border-radius: 17px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgb(192 50 96 / 18%), transparent 56%),
+    linear-gradient(155deg, rgb(255 255 255 / 4%), rgb(13 3 8 / 84%));
+  box-shadow: 0 15px 38px rgb(7 1 4 / 28%), inset 0 1px rgb(255 255 255 / 5%);
+}
+
+.tutorial-image img {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 11px;
+  background: #080609;
+  object-fit: contain;
+}
+
+.tutorial-image figcaption {
+  padding-top: 8px;
+}
+
+.tutorial-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 17px;
+}
+
+.tutorial-pagination a {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  padding: 0 12px;
+  border: 1px solid rgb(255 231 239 / 13%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 4%);
+  color: #edb4c5;
+  font-size: 10px;
+  text-decoration: none;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.tutorial-pagination a:hover {
+  border-color: rgb(238 158 181 / 45%);
+  background: rgb(192 50 96 / 15%);
+}
+
 .footer {
   min-height: 68px;
   border-top: 1px solid rgb(255 238 243 / 13%);
@@ -373,6 +580,19 @@ h1 span {
 
   .step-card {
     border-radius: 18px;
+  }
+
+  .tutorial-slide {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 17px;
+  }
+
+  .tutorial-image {
+    width: min(100%, 240px);
+  }
+
+  .axis-figure {
+    max-width: 100%;
   }
 
   .step-heading {

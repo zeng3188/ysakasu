@@ -6,11 +6,11 @@
     <meta name="theme-color" content="#210711">
     <meta
       name="description"
-      content="WWR IOS 应用与 iOS 安装格式的简要介绍。"
+      content="WWR IOS 安装说明、实机演示与模组界面教程。"
     >
     <title>WWR IOS</title>
     <link rel="icon" type="image/jpeg" href="VZK8qw2.jpeg">
-<link rel="apple-touch-icon" href="VZK8qw2.jpeg">
+    <link rel="apple-touch-icon" href="VZK8qw2.jpeg">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -21,13 +21,14 @@
           <a href="#certificate">证书说明</a>
           <a href="#recording">安装教程</a>
           <a href="#redeem">兑换码</a>
+          <a href="#tutorial">模组教程</a>
         </nav>
       </header>
 
       <section class="intro" id="home" aria-labelledby="page-title">
         <p class="eyebrow"><span aria-hidden="true"></span> WWR IOS · 安装与游玩指南</p>
         <h1 id="page-title">WWR <span>IOS</span></h1>
-        <p class="hero-note">从准备证书，到查看演示，再到进入游戏。三步开始你的 WWR 体验。</p>
+        <p class="hero-note">从了解安装方式，到查看实机演示和模组界面说明，按步骤开始 WWR 体验。</p>
         <a class="primary-link" href="#certificate">查看开始步骤 <span aria-hidden="true">↓</span></a>
       </section>
 
@@ -40,7 +41,7 @@
           <p class="summary">
             IPA 是 Apple iOS 应用的安装包格式，包含应用运行所需的程序与资源。开发者证书用于对应用签名、标识开发者，并支持符合 Apple 规则的安装与测试。
           </p>
-   <p class="install-note">证书可以自行闲鱼购买，一般会有教程安装全能签，或者在ios上打开<a href="https://sign.drnrt8.cn" target="_blank" rel="noopener noreferrer">全能签官网</a>进行安装，完成后在手机设置-隐私-滑倒最底打开开发者选项。</p>
+   <p class="install-note">证书可以自行闲鱼购买，一般会有教程安装全能签，或者在 iOS 上打开<a href="https://sign.drnrt8.cn" target="_blank" rel="noopener noreferrer">全能签官网</a>进行安装，完成后在手机“设置 → 隐私”中滑到最底部，打开开发者选项。</p>
         </section>
 
         <section class="step-card recording-card" id="recording" aria-labelledby="recording-title">
@@ -53,13 +54,6 @@
             您的浏览器暂不支持播放此视频。
           </video>
           <p class="video-caption">将文件下载，并在全能签中打开，勾选签名后安装即可。</p>
-          <a
-            class="download-button"
-            href="https://ghfast.top/https://github.com/zeng3188/ysakasu/releases/download/ysakasu/WR.IPA"
-download="WR.IPA"
-          >
-            <span aria-hidden="true">↓</span> 下载
-          </a>
         </section>
 
         <section class="step-card redeem-card" id="redeem" aria-labelledby="redeem-title">
@@ -69,6 +63,91 @@ download="WR.IPA"
           <h2 id="redeem-title">打开程序，输入兑换码</h2>
           <p class="install-note">验证后即可生效。</p>
         </section>
+
+        <section class="step-card tutorial-card" id="tutorial" aria-labelledby="tutorial-title">
+          <div class="step-heading">
+            <p class="step-number">STEP 04 <span>模组教程</span></p>
+            <span class="load-note">左右滑动浏览</span>
+          </div>
+          <h2 id="tutorial-title">认识模组菜单</h2>
+          <p class="tutorial-intro">
+            三张图依次介绍对战、人机与画质页面。手机上横向滑动即可切换，也可以用下方按钮跳转。
+          </p>
+
+          <div class="tutorial-track" role="region" aria-label="模组菜单教程，可横向滑动" tabindex="0">
+            <article class="tutorial-slide" id="tutorial-battle" aria-labelledby="tutorial-battle-title">
+              <div class="tutorial-copy">
+                <p class="tutorial-index">01 / 03 · 对战</p>
+                <h3 id="tutorial-battle-title">状态、信标与三维坐标</h3>
+                <p>
+                  对战页集中展示机器人状态、信标和位置相关控件。X、Y、Z 是三条互相垂直的空间轴，可用来理解游戏中的三维坐标。
+                  坐标示意图只说明方向关系，不代表游戏内的实际数值或轴向定义。
+                </p>
+                <p class="tutorial-caution">
+                  涉及位置或对局状态的功能可能影响游戏规则；请仅在自己拥有或获授权的测试环境中使用。
+                </p>
+                <figure class="axis-figure">
+                  <svg viewBox="0 0 300 210" role="img" aria-labelledby="axis-title axis-desc">
+                    <title id="axis-title">X、Y、Z 三维坐标轴示意图</title>
+                    <desc id="axis-desc">三条带箭头且互相垂直的坐标轴从原点 O 发出，分别标记 X、Y 和 Z。</desc>
+                    <defs>
+                      <marker id="axis-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                        <path d="M0,0 L8,4 L0,8 Z" fill="#ef9bb4"></path>
+                      </marker>
+                    </defs>
+                    <path class="axis-line axis-x" d="M128 112 L266 112"></path>
+                    <path class="axis-line axis-y" d="M128 112 L48 164"></path>
+                    <path class="axis-line axis-z" d="M128 112 L128 24"></path>
+                    <circle class="axis-origin" cx="128" cy="112" r="5"></circle>
+                    <text class="axis-label" x="276" y="118">X</text>
+                    <text class="axis-label" x="30" y="180">Y</text>
+                    <text class="axis-label" x="125" y="18">Z</text>
+                    <text class="axis-origin-label" x="139" y="132">原点 O</text>
+                  </svg>
+                  <figcaption>三条坐标轴互相垂直，共同描述空间中的位置。</figcaption>
+                </figure>
+              </div>
+              <figure class="tutorial-image">
+                <img src="media/tutorial-battle.png" alt="模组菜单的对战页面，展示状态、信标和 X、Y、Z 坐标控件" loading="lazy" decoding="async">
+                <figcaption>对战页面</figcaption>
+              </figure>
+            </article>
+
+            <article class="tutorial-slide" id="tutorial-pve" aria-labelledby="tutorial-pve-title">
+              <div class="tutorial-copy">
+                <p class="tutorial-index">02 / 03 · 人机</p>
+                <h3 id="tutorial-pve-title">PVE 与机器人选项</h3>
+                <p>
+                  人机页面汇集机器人相关选项。请先确认当前模式和选项说明，再按游戏规则使用；可能改变对局状态的功能，仅限本地或明确授权的测试场景。
+                </p>
+              </div>
+              <figure class="tutorial-image">
+                <img src="media/tutorial-pve.png" alt="模组菜单的人机页面，展示机器人相关选项" loading="lazy" decoding="async">
+                <figcaption>人机页面</figcaption>
+              </figure>
+            </article>
+
+            <article class="tutorial-slide" id="tutorial-quality" aria-labelledby="tutorial-quality-title">
+              <div class="tutorial-copy">
+                <p class="tutorial-index">03 / 03 · 画质</p>
+                <h3 id="tutorial-quality-title">按设备调整画面表现</h3>
+                <p>
+                  画质页面提供阴影、分辨率和纹理等选项。降低部分效果可能减轻设备负载；建议每次只调整一项，再观察画面与运行流畅度。
+                </p>
+              </div>
+              <figure class="tutorial-image">
+                <img src="media/tutorial-quality.png" alt="模组菜单的画质页面，展示阴影、分辨率和纹理选项" loading="lazy" decoding="async">
+                <figcaption>画质页面</figcaption>
+              </figure>
+            </article>
+          </div>
+
+          <nav class="tutorial-pagination" aria-label="选择教程页面">
+            <a href="#tutorial-battle">01 对战</a>
+            <a href="#tutorial-pve">02 人机</a>
+            <a href="#tutorial-quality">03 画质</a>
+          </nav>
+        </section>
       </div>
 
       <footer class="footer">
@@ -77,4 +156,4 @@ download="WR.IPA"
       </footer>
     </main>
   </body>
-</html>  
+</html>
